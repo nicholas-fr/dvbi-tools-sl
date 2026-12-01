@@ -8,7 +8,7 @@
              xmlns:tva="urn:tva:metadata:2024"
              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
              xsi:schemaLocation="urn:dvb:metadata:servicediscovery:2025 dvbi_v7.0.xsd urn:tva:metadata:2024 tva_metadata_3-1.xsd urn:tva:mpeg7:2008 tva_mpeg7.xsd">
-	<Name>Device Info</Name>
+	<Name>Testing Tools</Name>
 	<ProviderName>NF</ProviderName>
 	<LCNTableList>
 		<LCNTable>
@@ -39,7 +39,7 @@
 			<RelatedMaterial>
 				<HowRelated href="urn:dvb:metadata:cs:LinkedApplicationCS:2019:1.2"/>
 				<MediaLocator>
-					<tva:MediaUri contentType="application/vnd.dvb.ait+xml">https://nicholas-fr.github.io/dvbi-tools-sl/aitx/drm_ref_app_prod.xml</tva:MediaUri>
+					<tva:MediaUri contentType="application/vnd.dvb.ait+xml">https://nicholas-fr.github.io/dvbi-tools-sl/aitx/drm_ref_app_prod.ait</tva:MediaUri>
 				</MediaLocator>
 			</RelatedMaterial>
 		</ServiceInstance>
@@ -52,7 +52,7 @@
 			<RelatedMaterial>
 				<HowRelated href="urn:dvb:metadata:cs:LinkedApplicationCS:2019:1.2"/>
 				<MediaLocator>
-					<tva:MediaUri contentType="application/vnd.dvb.ait+xml">https://nicholas-fr.github.io/dvbi-tools-sl/aitx/drm_ref_app_staging_html5.xml</tva:MediaUri>
+					<tva:MediaUri contentType="application/vnd.dvb.ait+xml">https://nicholas-fr.github.io/dvbi-tools-sl/aitx/drm_ref_app_staging_html5.ait</tva:MediaUri>
 				</MediaLocator>
 			</RelatedMaterial>
 		</ServiceInstance>
@@ -65,7 +65,7 @@
 			<RelatedMaterial>
 				<HowRelated href="urn:dvb:metadata:cs:LinkedApplicationCS:2019:1.2"/>
 				<MediaLocator>
-					<tva:MediaUri contentType="application/vnd.dvb.ait+xml">https://nicholas-fr.github.io/dvbi-tools-sl/aitx/drm_ref_app_staging_mse_eme.xml</tva:MediaUri>
+					<tva:MediaUri contentType="application/vnd.dvb.ait+xml">https://nicholas-fr.github.io/dvbi-tools-sl/aitx/drm_ref_app_staging_mse_eme.ait</tva:MediaUri>
 				</MediaLocator>
 			</RelatedMaterial>
 		</ServiceInstance>
@@ -78,7 +78,7 @@
 			<RelatedMaterial>
 				<HowRelated href="urn:dvb:metadata:cs:LinkedApplicationCS:2019:1.2"/>
 				<MediaLocator>
-					<tva:MediaUri contentType="application/vnd.dvb.ait+xml">https://nicholas-fr.github.io/dvbi-tools-sl/aitx/drm_ref_app_staging_oipf.xml</tva:MediaUri>
+					<tva:MediaUri contentType="application/vnd.dvb.ait+xml">https://nicholas-fr.github.io/dvbi-tools-sl/aitx/drm_ref_app_staging_oipf.ait</tva:MediaUri>
 				</MediaLocator>
 			</RelatedMaterial>
 		</ServiceInstance>
@@ -91,7 +91,7 @@
 			<RelatedMaterial>
 				<HowRelated href="urn:dvb:metadata:cs:LinkedApplicationCS:2019:1.2"/>
 				<MediaLocator>
-					<tva:MediaUri contentType="application/vnd.dvb.ait+xml">https://nicholas-fr.github.io/dvbi-tools-sl/aitx/drm_ref_app_testing.xml</tva:MediaUri>
+					<tva:MediaUri contentType="application/vnd.dvb.ait+xml">https://nicholas-fr.github.io/dvbi-tools-sl/aitx/drm_ref_app_testing.ait</tva:MediaUri>
 				</MediaLocator>
 			</RelatedMaterial>
 		</ServiceInstance>
