@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ServiceList version="1" 
+             xml:lang="en"
+             id="tag:tv.info,2026:tools"
+             xmlns="urn:dvb:metadata:servicediscovery:2025"
+             xmlns:dvbi-types="urn:dvb:metadata:servicediscovery-types:2023"
+             xmlns:mpeg7="urn:tva:mpeg7:2008"
+             xmlns:tva="urn:tva:metadata:2024"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="urn:dvb:metadata:servicediscovery:2025 dvbi_v7.0.xsd urn:tva:metadata:2024 tva_metadata_3-1.xsd urn:tva:mpeg7:2008 tva_mpeg7.xsd">
+	<Name>Device Info</Name>
+	<ProviderName>NF</ProviderName>
+	<LCNTableList>
+		<LCNTable>
+			<LCN channelNumber="1" serviceRef="tag:tv.info,2026:ua"/>
+			<LCN channelNumber="10" serviceRef="tag:tv.info,2026:drm_ref_app_prod"/>
+			<LCN channelNumber="11" serviceRef="tag:tv.info,2026:drm_ref_app_staging_html5"/>
+			<LCN channelNumber="12" serviceRef="tag:tv.info,2026:drm_ref_app_staging_mse_eme"/>
+			<LCN channelNumber="13" serviceRef="tag:tv.info,2026:drm_ref_app_staging_oipf"/>
+			<LCN channelNumber="14" serviceRef="tag:tv.info,2026:drm_ref_app_testing"/>
+		</LCNTable>
+	</LCNTableList>
+	<Service version="1">
+		<UniqueIdentifier>tag:tv.info,2026:ua</UniqueIdentifier>
+		<ServiceInstance priority="1">
+			<RelatedMaterial>
+				<HowRelated href="urn:dvb:metadata:cs:LinkedApplicationCS:2019:1.2"/>
+				<MediaLocator>
+					<tva:MediaUri contentType="application/xhtml+xml">https://nicholas-fr.github.io/ua/ua.html</tva:MediaUri>
+				</MediaLocator>
+			</RelatedMaterial>
+		</ServiceInstance>
+		<ServiceName>User-Agent</ServiceName>
+		<ProviderName>NF</ProviderName>
+	</Service>
+	<Service version="1">
+		<UniqueIdentifier>tag:tv.info,2026:drm_ref_app_prod</UniqueIdentifier>
+		<ServiceInstance priority="1">
+			<RelatedMaterial>
+				<HowRelated href="urn:dvb:metadata:cs:LinkedApplicationCS:2019:1.2"/>
+				<MediaLocator>
+					<tva:MediaUri contentType="application/vnd.dvb.ait+xml">https://nicholas-fr.github.io/dvbi-tools-sl/aitx/drm_ref_app_prod.xml</tva:MediaUri>
+				</MediaLocator>
+			</RelatedMaterial>
+		</ServiceInstance>
+		<ServiceName>HbbTV DRM RefApp Prod</ServiceName>
+		<ProviderName>HbbTV Association</ProviderName>
+	</Service>
+	<Service version="1">
+		<UniqueIdentifier>tag:tv.info,2026:drm_ref_app_staging_html5</UniqueIdentifier>
+		<ServiceInstance priority="1">
+			<RelatedMaterial>
+				<HowRelated href="urn:dvb:metadata:cs:LinkedApplicationCS:2019:1.2"/>
+				<MediaLocator>
+					<tva:MediaUri contentType="application/vnd.dvb.ait+xml">https://nicholas-fr.github.io/dvbi-tools-sl/aitx/drm_ref_app_staging_html5.xml</tva:MediaUri>
+				</MediaLocator>
+			</RelatedMaterial>
+		</ServiceInstance>
+		<ServiceName>HbbTV DRM RefApp Staging HTML5</ServiceName>
+		<ProviderName>HbbTV Association</ProviderName>
+	</Service>
+	<Service version="1">
+		<UniqueIdentifier>tag:tv.info,2026:drm_ref_app_staging_mse_eme</UniqueIdentifier>
+		<ServiceInstance priority="1">
+			<RelatedMaterial>
+				<HowRelated href="urn:dvb:metadata:cs:LinkedApplicationCS:2019:1.2"/>
+				<MediaLocator>
+					<tva:MediaUri contentType="application/vnd.dvb.ait+xml">https://nicholas-fr.github.io/dvbi-tools-sl/aitx/drm_ref_app_staging_mse_eme.xml</tva:MediaUri>
+				</MediaLocator>
+			</RelatedMaterial>
+		</ServiceInstance>
+		<ServiceName>HbbTV DRM RefApp Staging MSE-EME</ServiceName>
+		<ProviderName>HbbTV Association</ProviderName>
+	</Service>
+	<Service version="1">
+		<UniqueIdentifier>tag:tv.info,2026:drm_ref_app_staging_oipf</UniqueIdentifier>
+		<ServiceInstance priority="1">
+			<RelatedMaterial>
+				<HowRelated href="urn:dvb:metadata:cs:LinkedApplicationCS:2019:1.2"/>
+				<MediaLocator>
+					<tva:MediaUri contentType="application/vnd.dvb.ait+xml">https://nicholas-fr.github.io/dvbi-tools-sl/aitx/drm_ref_app_staging_oipf.xml</tva:MediaUri>
+				</MediaLocator>
+			</RelatedMaterial>
+		</ServiceInstance>
+		<ServiceName>HbbTV DRM RefApp Staging OIPF</ServiceName>
+		<ProviderName>HbbTV Association</ProviderName>
+	</Service>
+	<Service version="1">
+		<UniqueIdentifier>tag:tv.info,2026:drm_ref_app_testing</UniqueIdentifier>
+		<ServiceInstance priority="1">
+			<RelatedMaterial>
+				<HowRelated href="urn:dvb:metadata:cs:LinkedApplicationCS:2019:1.2"/>
+				<MediaLocator>
+					<tva:MediaUri contentType="application/vnd.dvb.ait+xml">https://nicholas-fr.github.io/dvbi-tools-sl/aitx/drm_ref_app_testing.xml</tva:MediaUri>
+				</MediaLocator>
+			</RelatedMaterial>
+		</ServiceInstance>
+		<ServiceName>HbbTV DRM RefApp Testing</ServiceName>
+		<ProviderName>HbbTV Association</ProviderName>
+	</Service>
+</ServiceList>
