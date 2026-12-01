@@ -13,11 +13,12 @@
 	<LCNTableList>
 		<LCNTable>
 			<LCN channelNumber="1" serviceRef="tag:tv.info,2026:ua"/>
-			<LCN channelNumber="10" serviceRef="tag:tv.info,2026:drm_ref_app_prod"/>
-			<LCN channelNumber="11" serviceRef="tag:tv.info,2026:drm_ref_app_staging_html5"/>
-			<LCN channelNumber="12" serviceRef="tag:tv.info,2026:drm_ref_app_staging_mse_eme"/>
-			<LCN channelNumber="13" serviceRef="tag:tv.info,2026:drm_ref_app_staging_oipf"/>
-			<LCN channelNumber="14" serviceRef="tag:tv.info,2026:drm_ref_app_testing"/>
+			<LCN channelNumber="10" serviceRef="tag:tv.info,2026:drm_ref_app_prod_aitx"/>
+			<LCN channelNumber="11" serviceRef="tag:tv.info,2026:drm_ref_app_prod_html"/>
+			<LCN channelNumber="12" serviceRef="tag:tv.info,2026:drm_ref_app_staging_html5"/>
+			<LCN channelNumber="13" serviceRef="tag:tv.info,2026:drm_ref_app_staging_mse_eme"/>
+			<LCN channelNumber="14" serviceRef="tag:tv.info,2026:drm_ref_app_staging_oipf"/>
+			<LCN channelNumber="15" serviceRef="tag:tv.info,2026:drm_ref_app_testing"/>
 		</LCNTable>
 	</LCNTableList>
 	<Service version="1">
@@ -34,7 +35,7 @@
 		<ProviderName>NF</ProviderName>
 	</Service>
 	<Service version="1">
-		<UniqueIdentifier>tag:tv.info,2026:drm_ref_app_prod</UniqueIdentifier>
+		<UniqueIdentifier>tag:tv.info,2026:drm_ref_app_prod_aitx</UniqueIdentifier>
 		<ServiceInstance priority="1">
 			<DisplayName>(AITX) HbbTV DRM RefApp Prod</DisplayName>
 			<RelatedMaterial>
@@ -44,7 +45,12 @@
 				</MediaLocator>
 			</RelatedMaterial>
 		</ServiceInstance>
-		<ServiceInstance priority="2">
+		<ServiceName>HbbTV DRM RefApp Prod</ServiceName>
+		<ProviderName>HbbTV Association</ProviderName>
+	</Service>	
+	<Service version="1">
+		<UniqueIdentifier>tag:tv.info,2026:drm_ref_app_prod_html</UniqueIdentifier>
+		<ServiceInstance priority="1">
 			<DisplayName>(HTML) HbbTV DRM RefApp Prod</DisplayName>
 			<RelatedMaterial>
 				<HowRelated href="urn:dvb:metadata:cs:LinkedApplicationCS:2019:1.2"/>
